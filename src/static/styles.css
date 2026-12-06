@@ -89,13 +89,46 @@ section h3 {
 }
 
 .participants-list {
-  padding-left: 20px;
+  padding: 0;
+  list-style: none;
   color: #424a70;
   overflow-wrap: anywhere;
 }
 
 .participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
   margin-bottom: 3px;
+  border-bottom: 1px solid #d9def3;
+}
+
+.participants-list li:last-child {
+  border-bottom: none;
+}
+
+.unregister-button {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #c62828;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.unregister-button:hover,
+.unregister-button:focus-visible {
+  background-color: #ffebee;
+}
+
+.unregister-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
 }
 
 .participants-empty {
